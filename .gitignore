@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*firebase-adminsdk*.json
+*service-account*.json
+*serviceAccount*.json
+credentials.json
+coursePlans.json
+.mapping-db/
+out/
+*.zip
+*.log
+.DS_Store
+__MACOSX/

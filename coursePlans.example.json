@@ -1,0 +1,9 @@
+[
+  {
+    "courseName": "Example course (synthetic fixture)",
+    "lessons": [
+      {"id": "example-lesson-a", "name": "Lesson A", "topics": "Example topic A"},
+      {"id": "example-lesson-b", "name": "Lesson B", "topics": "Example topic B"}
+    ]
+  }
+]
